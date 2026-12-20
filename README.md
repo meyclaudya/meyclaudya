@@ -1,15 +1,13 @@
 # 👋 Hi, I'm Mey Claudya!
 
-Information Systems student who loves building things for the web and mobile. I'm still early in my journey, but I enjoy learning by doing, turning ideas into real projects, and making them look good and feel easy to use.
+I like building things for the web and mobile, and making sure they're actually pleasant to use. Currently growing my skills in React, React Native, and UI/UX design, one project at a time.
 
 ## 💫 About Me
 
-- 🎓 Information Systems student at Universitas Prima Indonesia
-- 🌐 Interested in **Web Development**
-- 📱 Exploring **Mobile Development**
-- 🎨 Passionate about **UI/UX Design**
-- 🌱 Currently learning React Native and sharpening my design skills
-- 🤝 Open to collaboration, feedback, and new learning opportunities
+- 🎓 Studying Information Systems at Universitas Prima Indonesia
+- 🌐 Building clean, responsive web interfaces
+- 📱 Developing cross-platform mobile apps
+- 🎨 Designing interfaces and prototypes with a focus on usability
 
 ## 💻 Tech Stack
 
@@ -34,13 +32,6 @@ Information Systems student who loves building things for the web and mobile. I'
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-## 🎯 What I'm Focusing On
-
-- Building responsive and clean web interfaces
-- Learning cross-platform mobile app development with React Native
-- Designing user-friendly interfaces and prototypes in Figma
-- Writing cleaner code and improving my project structure
-
 ## 📫 Let's Connect
 
-Feel free to reach out if you want to collaborate, share tips, or just chat about tech!
+Open to collaborations, discussions, and new opportunities. Feel free to reach out!
