@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mey Claudya!
 
-I like building things for the web and mobile, and making sure they're actually pleasant to use. Currently growing my skills in React, React Native, and UI/UX design, one project at a time.
+I like building things for the web and mobile, and making sure they're actually pleasant to use. 
 
 ## 💫 About Me
 
